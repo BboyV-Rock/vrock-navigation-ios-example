@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FE47D1CD558641DB8919C2EA /* VRockNavigationLicense in Frameworks */ = {isa = PBXBuildFile; productRef = 6F05AC121C2748DA96E3F843 /* VRockNavigationLicense */; };
+		F817B44E80D748E8BC048900 /* VRockNavigationSpeedLimitsOSM in Frameworks */ = {isa = PBXBuildFile; productRef = CE90F279425E442E9B8CFE89 /* VRockNavigationSpeedLimitsOSM */; };
+		1CBBFD3BE6B4CBD7C880A3BD /* VRockNavigationRoutingOSRM in Frameworks */ = {isa = PBXBuildFile; productRef = 9AE8464A7885471B482C137E /* VRockNavigationRoutingOSRM */; };
+		3010375B181BC712909ADA49 /* VRockNavigationMapLibre in Frameworks */ = {isa = PBXBuildFile; productRef = C48B945BAAC88905CEB413F6 /* VRockNavigationMapLibre */; };
+		5AB5517E8E864CD09F6CA4B7 /* VRockNavigationRoutingGoogle in Frameworks */ = {isa = PBXBuildFile; productRef = E012B9D0420F4890AFCCB56F /* VRockNavigationRoutingGoogle */; };
+		74A0A74858974ED585434120 /* VRockNavigationGoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 5637D14B221D446E87339170 /* VRockNavigationGoogleMaps */; };
+		83A9FBDC46BA4D61A6BB25A8 /* VRockNavigationVoice in Frameworks */ = {isa = PBXBuildFile; productRef = 19FB41387AA141D19C2476EB /* VRockNavigationVoice */; };
+		98F113374BC5F3996293C9C0 /* VRockNavigationCore in Frameworks */ = {isa = PBXBuildFile; productRef = C683BDB7F9B7FE9B5F582AA7 /* VRockNavigationCore */; };
+		D6184E8C9208837B15585D59 /* VRockNavigationUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5BABEFDB65C95CE2FC47C4FD /* VRockNavigationUIKit */; };
+		E2B3E0043A33FF506CB4773C /* VRockNavigationSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 0FFE7563DE783C796E104056 /* VRockNavigationSwiftUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2EEC41B9C46AF2BAF149F1D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E8F313BA2B0DDA098D7831BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4DE3F6930C251DD007A9E1C;
+			remoteInfo = "vrock-navigation-ios-example";
+		};
+		F9B0B4F38839C6588859BCAA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E8F313BA2B0DDA098D7831BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4DE3F6930C251DD007A9E1C;
+			remoteInfo = "vrock-navigation-ios-example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00794C7815BD41EEAE32F95A /* Config/App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/App.xcconfig; sourceTree = "<group>"; };
+		7704A585DC2143659C69A9C0 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		C4DE3F6A30C251DD007A9E1C /* vrock-navigation-ios-example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "vrock-navigation-ios-example.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4DE3F7730C251E0007A9E1C /* vrock-navigation-ios-exampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "vrock-navigation-ios-exampleTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4DE3F8130C251E0007A9E1C /* vrock-navigation-ios-exampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "vrock-navigation-ios-exampleUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE6617DB57E34F8C884BFB0B /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Secrets.xcconfig; path = Config/Secrets.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0499103DA6A8D18F3BC6E433 /* vrock-navigation-ios-example */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "vrock-navigation-ios-example";
+			sourceTree = "<group>";
+		};
+		06B4BF945B9C224B8BA50599 /* vrock-navigation-ios-exampleUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "vrock-navigation-ios-exampleUITests";
+			sourceTree = "<group>";
+		};
+		08DC741E233B45CB80B2E3FC /* vrock-navigation-ios-exampleTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "vrock-navigation-ios-exampleTests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00ED78DB92B35823CA2AE5AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		6B4F04315C51456468820741 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				98F113374BC5F3996293C9C0 /* VRockNavigationCore in Frameworks */,
+				3010375B181BC712909ADA49 /* VRockNavigationMapLibre in Frameworks */,
+				1CBBFD3BE6B4CBD7C880A3BD /* VRockNavigationRoutingOSRM in Frameworks */,
+				E2B3E0043A33FF506CB4773C /* VRockNavigationSwiftUI in Frameworks */,
+				D6184E8C9208837B15585D59 /* VRockNavigationUIKit in Frameworks */,
+				5AB5517E8E864CD09F6CA4B7 /* VRockNavigationRoutingGoogle in Frameworks */,
+				74A0A74858974ED585434120 /* VRockNavigationGoogleMaps in Frameworks */,
+				83A9FBDC46BA4D61A6BB25A8 /* VRockNavigationVoice in Frameworks */,
+				FE47D1CD558641DB8919C2EA /* VRockNavigationLicense in Frameworks */,
+				F817B44E80D748E8BC048900 /* VRockNavigationSpeedLimitsOSM in Frameworks */,
+			);
+		};
+		8E5A74EB0766EC6219FA239E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		250433BF788C2F71471903E3 = {
+			isa = PBXGroup;
+			children = (
+				7704A585DC2143659C69A9C0 /* README.md */,
+				0499103DA6A8D18F3BC6E433 /* vrock-navigation-ios-example */,
+				08DC741E233B45CB80B2E3FC /* vrock-navigation-ios-exampleTests */,
+				06B4BF945B9C224B8BA50599 /* vrock-navigation-ios-exampleUITests */,
+				00794C7815BD41EEAE32F95A /* Config/App.xcconfig */,
+				CE6617DB57E34F8C884BFB0B /* Secrets.xcconfig */,
+				5718518ECC10318EDB25B110 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5718518ECC10318EDB25B110 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4DE3F6A30C251DD007A9E1C /* vrock-navigation-ios-example.app */,
+				C4DE3F7730C251E0007A9E1C /* vrock-navigation-ios-exampleTests.xctest */,
+				C4DE3F8130C251E0007A9E1C /* vrock-navigation-ios-exampleUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C4DE3F6930C251DD007A9E1C /* vrock-navigation-ios-example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 68EEF7E51A4D04C0A895AF85 /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-example" */;
+			buildPhases = (
+				38DE320185F2B7ECB12C8C36 /* Sources */,
+				6B4F04315C51456468820741 /* Frameworks */,
+				E1F71C3B38DD4CEAB89FD0CA /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				0499103DA6A8D18F3BC6E433 /* vrock-navigation-ios-example */,
+			);
+			name = "vrock-navigation-ios-example";
+			packageProductDependencies = (
+				5BABEFDB65C95CE2FC47C4FD /* VRockNavigationUIKit */,
+				9AE8464A7885471B482C137E /* VRockNavigationRoutingOSRM */,
+				C48B945BAAC88905CEB413F6 /* VRockNavigationMapLibre */,
+				0FFE7563DE783C796E104056 /* VRockNavigationSwiftUI */,
+				C683BDB7F9B7FE9B5F582AA7 /* VRockNavigationCore */,
+				E012B9D0420F4890AFCCB56F /* VRockNavigationRoutingGoogle */,
+				5637D14B221D446E87339170 /* VRockNavigationGoogleMaps */,
+				19FB41387AA141D19C2476EB /* VRockNavigationVoice */,
+				6F05AC121C2748DA96E3F843 /* VRockNavigationLicense */,
+				CE90F279425E442E9B8CFE89 /* VRockNavigationSpeedLimitsOSM */,
+			);
+			productName = "vrock-navigation-ios-example";
+			productReference = C4DE3F6A30C251DD007A9E1C /* vrock-navigation-ios-example.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4DE3F7630C251E0007A9E1C /* vrock-navigation-ios-exampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B58B1202E0152E1FEC9569CE /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-exampleTests" */;
+			buildPhases = (
+				7FBABCE7FB99DDB06C5D0C89 /* Sources */,
+				00ED78DB92B35823CA2AE5AE /* Frameworks */,
+				0DFAFE325D0016F963D52BD7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C0CB37A9B29246220EFA1631 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08DC741E233B45CB80B2E3FC /* vrock-navigation-ios-exampleTests */,
+			);
+			name = "vrock-navigation-ios-exampleTests";
+			productName = "vrock-navigation-ios-exampleTests";
+			productReference = C4DE3F7730C251E0007A9E1C /* vrock-navigation-ios-exampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C4DE3F8030C251E0007A9E1C /* vrock-navigation-ios-exampleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71ABCF7DD6BD971CDE59E9E7 /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */;
+			buildPhases = (
+				2758E22882C74CD0BCC777A8 /* Sources */,
+				8E5A74EB0766EC6219FA239E /* Frameworks */,
+				9586B70300485111932594E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				526A632E5E9C1087DC2CDF05 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				06B4BF945B9C224B8BA50599 /* vrock-navigation-ios-exampleUITests */,
+			);
+			name = "vrock-navigation-ios-exampleUITests";
+			productName = "vrock-navigation-ios-exampleUITests";
+			productReference = C4DE3F8130C251E0007A9E1C /* vrock-navigation-ios-exampleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E8F313BA2B0DDA098D7831BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					C4DE3F7630C251E0007A9E1C = {
+						TestTargetID = C4DE3F6930C251DD007A9E1C;
+					};
+					C4DE3F8030C251E0007A9E1C = {
+						TestTargetID = C4DE3F6930C251DD007A9E1C;
+					};
+				};
+			};
+			buildConfigurationList = BE16EB3C1687A41003D37070 /* Build configuration list for PBXProject "vrock-navigation-ios-example" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 250433BF788C2F71471903E3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 110;
+			productRefGroup = 5718518ECC10318EDB25B110 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4DE3F6930C251DD007A9E1C /* vrock-navigation-ios-example */,
+				C4DE3F7630C251E0007A9E1C /* vrock-navigation-ios-exampleTests */,
+				C4DE3F8030C251E0007A9E1C /* vrock-navigation-ios-exampleUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0DFAFE325D0016F963D52BD7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		9586B70300485111932594E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		E1F71C3B38DD4CEAB89FD0CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2758E22882C74CD0BCC777A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		38DE320185F2B7ECB12C8C36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		7FBABCE7FB99DDB06C5D0C89 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		526A632E5E9C1087DC2CDF05 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4DE3F6930C251DD007A9E1C /* vrock-navigation-ios-example */;
+			targetProxy = F9B0B4F38839C6588859BCAA /* PBXContainerItemProxy */;
+		};
+		C0CB37A9B29246220EFA1631 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4DE3F6930C251DD007A9E1C /* vrock-navigation-ios-example */;
+			targetProxy = 2EEC41B9C46AF2BAF149F1D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A44246C6EE24B3E21A171FB /* Release configuration for PBXNativeTarget "vrock-navigation-ios-exampleTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-exampleTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/vrock-navigation-ios-example.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/vrock-navigation-ios-example";
+			};
+			name = Release;
+		};
+		43365E7A94AEDE8CF5059CCE /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-exampleUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "vrock-navigation-ios-example";
+			};
+			name = Debug;
+		};
+		497F7052429ACC52A4CAF61D /* Debug configuration for PBXProject "vrock-navigation-ios-example" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5569C8157647522D5638092B /* Release configuration for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-exampleUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "vrock-navigation-ios-example";
+			};
+			name = Release;
+		};
+		61AB0F4FC64E6349B5578065 /* Release configuration for PBXProject "vrock-navigation-ios-example" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8CBE53230AE2BF9DB051D5ED /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-example" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00794C7815BD41EEAE32F95A /* Config/App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Use your location to center the map and update the car’s position during a GPS test trip.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-example";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B4B528A372130507C0FD9AF1 /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-exampleTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-exampleTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/vrock-navigation-ios-example.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/vrock-navigation-ios-example";
+			};
+			name = Debug;
+		};
+		C9FE5830619DB0E6FFB5A866 /* Release configuration for PBXNativeTarget "vrock-navigation-ios-example" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00794C7815BD41EEAE32F95A /* Config/App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B466NH3DX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Use your location to center the map and update the car’s position during a GPS test trip.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrock.navigationexample.vrock-navigation-ios-example";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		68EEF7E51A4D04C0A895AF85 /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CBE53230AE2BF9DB051D5ED /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-example" */,
+				C9FE5830619DB0E6FFB5A866 /* Release configuration for PBXNativeTarget "vrock-navigation-ios-example" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		71ABCF7DD6BD971CDE59E9E7 /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43365E7A94AEDE8CF5059CCE /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */,
+				5569C8157647522D5638092B /* Release configuration for PBXNativeTarget "vrock-navigation-ios-exampleUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		B58B1202E0152E1FEC9569CE /* Build configuration list for PBXNativeTarget "vrock-navigation-ios-exampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4B528A372130507C0FD9AF1 /* Debug configuration for PBXNativeTarget "vrock-navigation-ios-exampleTests" */,
+				1A44246C6EE24B3E21A171FB /* Release configuration for PBXNativeTarget "vrock-navigation-ios-exampleTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		BE16EB3C1687A41003D37070 /* Build configuration list for PBXProject "vrock-navigation-ios-example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				497F7052429ACC52A4CAF61D /* Debug configuration for PBXProject "vrock-navigation-ios-example" */,
+				61AB0F4FC64E6349B5578065 /* Release configuration for PBXProject "vrock-navigation-ios-example" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/BboyV-Rock/vrock-navigation-ios-sdk.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0FFE7563DE783C796E104056 /* VRockNavigationSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationSwiftUI;
+		};
+		19FB41387AA141D19C2476EB /* VRockNavigationVoice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationVoice;
+		};
+		5637D14B221D446E87339170 /* VRockNavigationGoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationGoogleMaps;
+		};
+		5BABEFDB65C95CE2FC47C4FD /* VRockNavigationUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationUIKit;
+		};
+		9AE8464A7885471B482C137E /* VRockNavigationRoutingOSRM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationRoutingOSRM;
+		};
+		C48B945BAAC88905CEB413F6 /* VRockNavigationMapLibre */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationMapLibre;
+		};
+		C683BDB7F9B7FE9B5F582AA7 /* VRockNavigationCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationCore;
+		};
+		E012B9D0420F4890AFCCB56F /* VRockNavigationRoutingGoogle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationRoutingGoogle;
+		};
+		CE90F279425E442E9B8CFE89 /* VRockNavigationSpeedLimitsOSM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationSpeedLimitsOSM;
+		};
+		6F05AC121C2748DA96E3F843 /* VRockNavigationLicense */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			productName = VRockNavigationLicense;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E8F313BA2B0DDA098D7831BD /* Project object */;
+	validationLevel = 1;
+}

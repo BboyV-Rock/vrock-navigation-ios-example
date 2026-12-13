@@ -1,0 +1,5 @@
+GOOGLE_API_KEY =
+VROCK_ACTIVATION_KEY =
+#include? "Secrets.xcconfig"
+
+INFOPLIST_FILE = Config/Info.plist
