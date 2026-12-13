@@ -1,5 +1,5 @@
 {
-  "originHash" : "7aa02895b8b8030096b397b21f4177abf80fcbd7b3e5f9364a655a38a9c446b4",
+  "originHash" : "edb51b1a7e6f03280c7ec5d91476b7acc109d60842b76218a6e5a32aa59632d2",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -56,12 +56,12 @@
       }
     },
     {
-      "identity" : "vrock-navigation-ios-sdk",
+      "identity" : "vrock-navigation-ios-distribution",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/BboyV-Rock/vrock-navigation-ios-sdk.git",
+      "location" : "https://github.com/BboyV-Rock/vrock-navigation-ios-distribution.git",
       "state" : {
-        "branch" : "master",
-        "revision" : "e6edcc6c77efad5c5bdd89b97c53da483f6760c0"
+        "revision" : "8349f029f1fcb102996f50429deac568c6ce8ea2",
+        "version" : "0.1.0"
       }
     }
   ],

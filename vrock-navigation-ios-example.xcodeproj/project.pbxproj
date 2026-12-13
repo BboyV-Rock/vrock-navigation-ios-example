@@ -218,7 +218,7 @@
 			mainGroup = 250433BF788C2F71471903E3;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */,
+				C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */,
 			);
 			preferredProjectObjectVersion = 110;
 			productRefGroup = 5718518ECC10318EDB25B110 /* Products */;
@@ -593,12 +593,12 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */ = {
+		C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/BboyV-Rock/vrock-navigation-ios-sdk.git";
+			repositoryURL = "https://github.com/BboyV-Rock/vrock-navigation-ios-distribution.git";
 			requirement = {
-				branch = master;
-				kind = branch;
+				kind = exactVersion;
+				version = 0.1.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -606,52 +606,52 @@
 /* Begin XCSwiftPackageProductDependency section */
 		0FFE7563DE783C796E104056 /* VRockNavigationSwiftUI */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationSwiftUI;
 		};
 		19FB41387AA141D19C2476EB /* VRockNavigationVoice */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationVoice;
 		};
 		5637D14B221D446E87339170 /* VRockNavigationGoogleMaps */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationGoogleMaps;
 		};
 		5BABEFDB65C95CE2FC47C4FD /* VRockNavigationUIKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationUIKit;
 		};
 		9AE8464A7885471B482C137E /* VRockNavigationRoutingOSRM */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationRoutingOSRM;
 		};
 		C48B945BAAC88905CEB413F6 /* VRockNavigationMapLibre */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationMapLibre;
 		};
 		C683BDB7F9B7FE9B5F582AA7 /* VRockNavigationCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationCore;
 		};
 		E012B9D0420F4890AFCCB56F /* VRockNavigationRoutingGoogle */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationRoutingGoogle;
 		};
 		CE90F279425E442E9B8CFE89 /* VRockNavigationSpeedLimitsOSM */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationSpeedLimitsOSM;
 		};
 		6F05AC121C2748DA96E3F843 /* VRockNavigationLicense */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-sdk" */;
+			package = C4A464EB30C2632F0054AC6C /* XCRemoteSwiftPackageReference "vrock-navigation-ios-distribution" */;
 			productName = VRockNavigationLicense;
 		};
 /* End XCSwiftPackageProductDependency section */
