@@ -1,69 +1,69 @@
 {
-  "originHash" : "edb51b1a7e6f03280c7ec5d91476b7acc109d60842b76218a6e5a32aa59632d2",
-  "pins" : [
+  "originHash": "edb51b1a7e6f03280c7ec5d91476b7acc109d60842b76218a6e5a32aa59632d2",
+  "pins": [
     {
-      "identity" : "alamofire",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Alamofire/Alamofire.git",
-      "state" : {
-        "revision" : "bda9ed57d72988a3a2ada33d824583541f86eac6",
-        "version" : "5.12.2"
+      "identity": "alamofire",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/Alamofire/Alamofire.git",
+      "state": {
+        "revision": "bda9ed57d72988a3a2ada33d824583541f86eac6",
+        "version": "5.12.2"
       }
     },
     {
-      "identity" : "ios-maps-sdk",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/googlemaps/ios-maps-sdk.git",
-      "state" : {
-        "revision" : "e096f5c46d84c01c0a0a55df7263d5c6631535d6",
-        "version" : "11.2.0"
+      "identity": "ios-maps-sdk",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/googlemaps/ios-maps-sdk.git",
+      "state": {
+        "revision": "e096f5c46d84c01c0a0a55df7263d5c6631535d6",
+        "version": "11.2.0"
       }
     },
     {
-      "identity" : "maplibre-gl-native-distribution",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/maplibre/maplibre-gl-native-distribution.git",
-      "state" : {
-        "revision" : "13e41ab3d77ff5113e7e5d4ee87803b1f81f5683",
-        "version" : "6.31.0"
+      "identity": "maplibre-gl-native-distribution",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/maplibre/maplibre-gl-native-distribution.git",
+      "state": {
+        "revision": "13e41ab3d77ff5113e7e5d4ee87803b1f81f5683",
+        "version": "6.31.0"
       }
     },
     {
-      "identity" : "moya",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Moya/Moya.git",
-      "state" : {
-        "revision" : "c263811c1f3dbf002be9bd83107f7cdc38992b26",
-        "version" : "15.0.3"
+      "identity": "moya",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/Moya/Moya.git",
+      "state": {
+        "revision": "c263811c1f3dbf002be9bd83107f7cdc38992b26",
+        "version": "15.0.3"
       }
     },
     {
-      "identity" : "reactiveswift",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ReactiveCocoa/ReactiveSwift.git",
-      "state" : {
-        "revision" : "c43bae3dac73fdd3cb906bd5a1914686ca71ed3c",
-        "version" : "6.7.0"
+      "identity": "reactiveswift",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/ReactiveCocoa/ReactiveSwift.git",
+      "state": {
+        "revision": "c43bae3dac73fdd3cb906bd5a1914686ca71ed3c",
+        "version": "6.7.0"
       }
     },
     {
-      "identity" : "rxswift",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ReactiveX/RxSwift.git",
-      "state" : {
-        "revision" : "132aea4f236ccadc51590b38af0357a331d51fa2",
-        "version" : "6.10.2"
+      "identity": "rxswift",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/ReactiveX/RxSwift.git",
+      "state": {
+        "revision": "132aea4f236ccadc51590b38af0357a331d51fa2",
+        "version": "6.10.2"
       }
     },
     {
-      "identity" : "vrock-navigation-ios-distribution",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/BboyV-Rock/vrock-navigation-ios-distribution.git",
-      "state" : {
-        "revision" : "8349f029f1fcb102996f50429deac568c6ce8ea2",
-        "version" : "0.1.0"
+      "identity": "vrock-navigation-sdk-ios-distribution",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git",
+      "state": {
+        "revision": "8349f029f1fcb102996f50429deac568c6ce8ea2",
+        "version": "0.1.0"
       }
     }
   ],
-  "version" : 3
+  "version": 3
 }

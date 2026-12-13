@@ -8,7 +8,7 @@ Plan a route by tapping the map, then follow it with live GPS or **Tap to drive*
 
 Use **Xcode 27.2 or newer**. The example targets **iOS 27.2**. The SDK's minimum deployment target is **iOS 17**.
 
-Xcode downloads VRock Navigation SDK **0.1.0** from its public binary Swift package. Package downloads are anonymous. [VRock Navigation SDK](https://github.com/BboyV-Rock/vrock-navigation-ios-distribution)
+Xcode downloads VRock Navigation SDK **0.1.0** from its public binary Swift package. Package downloads are anonymous. [VRock Navigation SDK](https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution)
 
 ```sh
 git clone https://github.com/BboyV-Rock/vrock-navigation-ios-example.git
@@ -106,7 +106,7 @@ Enable **Routes API** and **Maps SDK for iOS** for the same key, set `GOOGLE_API
 
 ### Add the Swift package
 
-In Xcode, use **File → Add Package Dependencies** with `https://github.com/BboyV-Rock/vrock-navigation-ios-distribution.git` and select version **0.1.0**. Select the products your app imports.
+In Xcode, use **File → Add Package Dependencies** with `https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git` and select version **0.1.0**. Select the products your app imports.
 
 | Product | When to add it |
 | --- | --- |
