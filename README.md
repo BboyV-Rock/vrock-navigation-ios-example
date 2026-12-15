@@ -8,7 +8,7 @@ Plan a route by tapping the map, then follow it with live GPS or **Tap to drive*
 
 Use **Xcode 27.2 or newer**. The example targets **iOS 27.2**. The SDK's minimum deployment target is **iOS 17**.
 
-Xcode downloads VRock Navigation SDK **0.1.0** from its public binary Swift package. Package downloads are anonymous. [VRock Navigation SDK](https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution)
+Xcode downloads VRock Navigation SDK **0.1.2** from its public binary Swift package. Package downloads are anonymous. [VRock Navigation SDK](https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution)
 
 ```sh
 git clone https://github.com/BboyV-Rock/vrock-navigation-ios-example.git
@@ -26,7 +26,7 @@ xcodebuild -project vrock-navigation-ios-example.xcodeproj \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-The default **OSRM + MapLibre** mode uses a public OSRM endpoint for evaluation. In Debug, you can calculate a route and use **Tap to drive** without a Google key, a VRock activation key or GPS permission. Route requests and online map tiles need internet access.
+The default **OSRM + MapLibre** mode uses a public OSRM endpoint for evaluation. In **Debug**, you can calculate a route and use **Tap to drive** without a Google key, a VRock activation key or GPS permission. Route requests and online map tiles need internet access.
 
 ## Try the demo
 
@@ -40,9 +40,10 @@ The default **OSRM + MapLibre** mode uses a public OSRM endpoint for evaluation.
 Both screens use one `NavigationSession`. The demo expands the navigator to fill the screen when the trip starts. In portrait, the map meets the maneuver card and trip panel. In landscape, the maneuver card overlays the leading side of the map.
 
 1. Choose **SwiftUI** or **UIKit**, then select **OSRM + MapLibre** or **Google Routes + Google Maps**.
-2. Tap the map to pick a start and a destination. Each additional tap becomes the new destination, and the points in between become waypoints in tap order. The preview rebuilds automatically. Use **Undo** to remove the last point or **Clear** to remove them all.
-3. Choose **Tap to drive**, then tap forward along the route to simulate movement. For **GPS**, grant precise location access on an iPhone and start near the route. If you grant location access on first launch, the planner centers on you at city scale.
-4. Tap **End trip** to return to the planner.
+2. With location access, the planner uses a recent location or waits for the first usable update and centers once at city scale. Panning or selecting a route point takes priority over automatic centering.
+3. Tap the map to pick a start and a destination. Each additional tap becomes the new destination, and the points in between become waypoints in tap order. The preview rebuilds automatically. Use **Undo** to remove the last point or **Clear** to remove them all.
+4. Choose **Tap to drive**, then tap forward along the route to simulate movement. For **GPS**, grant precise location access on an iPhone and start near the route.
+5. Tap **End trip** to return to the planner.
 
 ### Follow the trip
 
@@ -106,7 +107,7 @@ Enable **Routes API** and **Maps SDK for iOS** for the same key, set `GOOGLE_API
 
 ### Add the Swift package
 
-In Xcode, use **File → Add Package Dependencies** with `https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git` and select version **0.1.0**. Select the products your app imports.
+In Xcode, use **File → Add Package Dependencies** with `https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git` and select version **0.1.2**. Select the products your app imports.
 
 | Product | When to add it |
 | --- | --- |

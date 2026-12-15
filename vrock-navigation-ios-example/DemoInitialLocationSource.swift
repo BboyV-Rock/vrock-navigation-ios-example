@@ -4,6 +4,8 @@ import VRockNavigationCore
 
 @MainActor
 final class DemoInitialLocationSource: NSObject, @preconcurrency CLLocationManagerDelegate {
+    private static let maximumLocationAge: TimeInterval = 60
+
     private enum Phase {
         case idle
         case requestingAuthorization
@@ -38,20 +40,14 @@ final class DemoInitialLocationSource: NSObject, @preconcurrency CLLocationManag
     }
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        guard manager === self.manager else { return }
-        let location = locations.reversed().first {
-            $0.horizontalAccuracy >= 0 && abs($0.timestamp.timeIntervalSinceNow) <= 15
+        guard manager === self.manager, phase == .requestingLocation else { return }
+        for location in locations.reversed() {
+            if deliver(location) { return }
         }
-        let callback = onLocation
-        cancel()
-        guard let location, let coordinate = NavigationCoordinate(
-            latitude: location.coordinate.latitude, longitude: location.coordinate.longitude
-        ) else { return }
-        callback?(coordinate)
     }
 
     func locationManager(_ manager: CLLocationManager, didFailWithError error: any Error) {
-        guard manager === self.manager else { return }
+        guard manager === self.manager, (error as? CLError)?.code != .locationUnknown else { return }
         cancel()
     }
 
@@ -63,12 +59,27 @@ final class DemoInitialLocationSource: NSObject, @preconcurrency CLLocationManag
             manager.requestWhenInUseAuthorization()
         case .authorizedWhenInUse, .authorizedAlways:
             guard phase != .requestingLocation else { return }
+            if let cached = manager.location, deliver(cached) { return }
             phase = .requestingLocation
-            manager.requestLocation()
+            manager.startUpdatingLocation()
         case .denied, .restricted:
             cancel()
         @unknown default:
             cancel()
         }
+    }
+
+    private func deliver(_ location: CLLocation) -> Bool {
+        guard location.horizontalAccuracy >= 0,
+              abs(location.timestamp.timeIntervalSinceNow) <= Self.maximumLocationAge,
+              let coordinate = NavigationCoordinate(
+                  latitude: location.coordinate.latitude, longitude: location.coordinate.longitude
+              )
+        else { return false }
+
+        let callback = onLocation
+        cancel()
+        callback?(coordinate)
+        return true
     }
 }

@@ -598,7 +598,7 @@
 			repositoryURL = "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git";
 			requirement = {
 				kind = exactVersion;
-				version = 0.1.0;
+				version = 0.1.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
