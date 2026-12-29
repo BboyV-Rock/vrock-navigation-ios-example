@@ -1,5 +1,7 @@
 # VRock Navigation iOS Example
 
+[VRock Navigation](https://vrocknavigation.com/?utm_source=github&utm_medium=referral&utm_campaign=ios_example) · [Interactive demo](https://vrocknavigation.com/?utm_source=github&utm_medium=referral&utm_campaign=ios_example#demo) · [iOS integration guide](https://vrocknavigation.com/ios-navigation-sdk/?utm_source=github&utm_medium=referral&utm_campaign=ios_example) · [Plans and pricing](https://vrocknavigation.com/?utm_source=github&utm_medium=referral&utm_campaign=ios_example#pricing)
+
 Plan a route by tapping the map, then follow it with live GPS or **Tap to drive**. The app runs the same trip in **SwiftUI** and **UIKit** with **OSRM + MapLibre** or **Google Routes + Google Maps**. It shows how to embed the SDK's navigation screens and how to use the same session in your own UI.
 
 [Quick start](#quick-start) · [Try the demo](#try-the-demo) · [Use the SDK in your app](#use-the-sdk-in-your-app) · [Build and test Release](#build-and-test-release)
@@ -366,7 +368,7 @@ The example resolves its UI text with `String(localized:)`. Add translations to 
 
 **Debug** supports navigation without a VRock activation key. Follow these steps to test **Release** on an iPhone.
 
-1. Select your signing team and register the bundle ID of the app you will install in the VRock cabinet. The example defaults to `com.vrock.navigationexample.vrock-navigation-ios-example`. If you change it for signing, issue the iOS activation key for the new bundle ID.
+1. Select your signing team and register the bundle ID of the app you will install in the [VRock cabinet](https://vrocknavigation.com/cabinet/). The example defaults to `com.vrock.navigationexample.vrock-navigation-ios-example`. If you change it for signing, issue the iOS activation key for the new bundle ID.
 2. Set `VROCK_ACTIVATION_KEY` in your local `Config/Secrets.xcconfig`. In your own app, call `NavigationLicense.configure(activationKey:)` at startup.
 3. Build and install with **Release**. Choose **OSRM + MapLibre**, add two points and start **Tap to drive**. The first license activation needs access to the VRock server. A valid cached license can be reused offline until it expires. Routing and online tiles still need internet access.
 
